@@ -4,7 +4,7 @@ Welcome to the test wiki!
 
 aardwolf abacinate
 
-[[http://3.bp.blogspot.com/-9qK-4O4l_uM/T8rG1-KTYPI/AAAAAAAAAfw/qGU7E-J9uNE/s1600/asdf_fan_comic__vampire_by_BuddyComics.png|alt=alt_text]]
+[[http://3.bp.blogspot.com/-9qK-4O4l_uM/T8rG1-KTYPI/AAAAAAAAAfw/qGU7E-J9uNE/s1600/asdf_fan_comic__vampire_by_BuddyComics.png|caption=caption_text|alt=alt_text]]
 
 <pre>
     Title: Foo
